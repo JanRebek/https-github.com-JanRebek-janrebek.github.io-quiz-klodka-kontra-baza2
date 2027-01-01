@@ -3,7 +3,7 @@
 //  2) MQTT przez WebSocket: publiczne brokery, działa też tam, gdzie WebRTC jest zablokowane.
 // Wiadomość ma numer, więc duplikaty i spóźnione kopie są odrzucane.
 window.claude=(()=>{
-  const CFG={prefix:'kkb-quiz-',peer:undefined,mqtt:['wss://broker.emqx.io:8084/mqtt','wss://broker.hivemq.com:8884/mqtt'],beat:2000,gone:12000,...(window.KKB_NET||{})};
+  const CFG={prefix:'kkb-quiz-',peer:undefined,mqtt:['wss://mqtt.eclipseprojects.io:443/mqtt','wss://broker.emqx.io:8084/mqtt','wss://broker.hivemq.com:8884/mqtt'],beat:2000,gone:12000,...(window.KKB_NET||{})};
   const ss={get(k){try{return sessionStorage.getItem(k)}catch{return null}},set(k,v){try{sessionStorage.setItem(k,v)}catch{}},del(k){try{sessionStorage.removeItem(k)}catch{}}};
   const rnd=()=>Array.from(crypto.getRandomValues(new Uint8Array(10)),b=>'abcdefghjkmnpqrstuvwxyz23456789'[b%31]).join('');
   const pin=()=>String(100000+crypto.getRandomValues(new Uint32Array(1))[0]%900000);

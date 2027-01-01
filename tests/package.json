@@ -1,0 +1,1 @@
+{"name":"quiz-tests","private":true,"scripts":{"servers":"node servers.js","test":"python3 test_gra.py"},"dependencies":{"aedes":"0.51.3","ws":"^8.0.0","peer":"1.0.2"}}
